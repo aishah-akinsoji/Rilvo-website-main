@@ -1,0 +1,293 @@
+@import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css');
+:root {
+  /* Rilvo Brand Colors */
+  --rilvo-blue: #1E3A8A;
+  --rilvo-light-blue: #3B82F6;
+  --rilvo-purple: #7C3AED;
+  --rilvo-gradient: linear-gradient(135deg, #3B82F6 0%, #7C3AED 100%);
+  --rilvo-gradient-light: linear-gradient(135deg, #DBEAFE 0%, #EDE9FE 100%);
+  
+  /* Custom Variables */
+  --border-radius: 0.625rem;
+  --box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --box-shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --transition: all 0.3s ease;
+}
+
+/* Custom Bootstrap theme colors */
+:root {
+  --bs-primary: var(--rilvo-light-blue);
+  --bs-secondary: #6c757d;
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+}
+
+/* Custom gradient utilities */
+.gradient-rilvo {
+  background: var(--rilvo-gradient);
+}
+
+.gradient-rilvo-light {
+  background: var(--rilvo-gradient-light) !important;
+}
+
+.text-gradient-rilvo {
+  background: var(--rilvo-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+}
+
+/* Custom button styles */
+.btn-rilvo {
+  background: var(--rilvo-gradient);
+  border: none;
+  color: white;
+  transition: var(--transition);
+}
+
+.btn-rilvo:hover {
+  opacity: 0.9;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.btn-outline-rilvo {
+  border: 2px solid var(--rilvo-light-blue);
+  color: var(--rilvo-light-blue);
+  background: transparent;
+  transition: var(--transition);
+}
+
+.btn-outline-rilvo:hover {
+  background: var(--rilvo-light-blue);
+  color: white;
+}
+
+/* Custom card styles */
+.card-hover {
+  transition: var(--transition);
+  border: none;
+  box-shadow: var(--box-shadow);
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--box-shadow-lg);
+}
+
+/* Custom badge styles */
+.badge-rilvo {
+  background: var(--rilvo-gradient);
+  color: white;
+}
+
+.badge-outline-rilvo {
+  border: 1px solid var(--rilvo-light-blue);
+  color: var(--rilvo-light-blue);
+  background: transparent;
+}
+
+/* Custom navbar styles */
+.navbar-rilvo {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Progress bar custom styles */
+.progress-rilvo {
+  height: 8px;
+  border-radius: var(--border-radius);
+}
+
+.progress-rilvo .progress-bar {
+  background: var(--rilvo-gradient);
+}
+
+/* Custom form styles */
+.form-control-rilvo {
+  border: 2px solid #e9ecef;
+  border-radius: var(--border-radius);
+  padding: 0.75rem 1rem;
+  transition: var(--transition);
+}
+
+.form-control-rilvo:focus {
+  border-color: var(--rilvo-light-blue);
+  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25);
+}
+
+/* Icon containers */
+.icon-container {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-container-sm {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Spacing utilities */
+.py-20 {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}
+
+.my-20 {
+  margin-top: 5rem !important;
+  margin-bottom: 5rem !important;
+}
+
+/* Text utilities */
+.text-muted-custom {
+  color: #6c757d !important;
+}
+
+.text-primary-custom {
+  color: var(--rilvo-light-blue) !important;
+}
+
+/* Animation utilities */
+.fade-in {
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom footer styles */
+.footer-dark {
+  background: #212529 !important;
+  color: #adb5bd;
+}
+
+.footer-dark h3 {
+  color: white;
+}
+
+.footer-dark .btn {
+  color: #adb5bd;
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+}
+
+.footer-dark .btn:hover {
+  color: white;
+}
+
+/* Mobile responsive improvements */
+@media (max-width: 768px) {
+  .py-20 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+  
+  .display-1 {
+    font-size: 2.5rem !important;
+  }
+  
+  .display-2 {
+    font-size: 2rem !important;
+  }
+}
+
+.h4 {
+    font-weight: 700;
+}
+
+/* Rating stars */
+.rating-star {
+  color: #ffc107;
+}
+
+/* Loading spinner */
+.spinner-rilvo {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Custom utilities for compatibility */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.object-cover {
+  object-fit: cover;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.backdrop-blur {
+  backdrop-filter: blur(10px);
+}
+
+/* Override Bootstrap defaults for better Rilvo styling */
+.card {
+  border-radius: var(--border-radius);
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.btn {
+  border-radius: var(--border-radius);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.form-control {
+  border-radius: var(--border-radius);
+}
+
+.badge {
+  border-radius: calc(var(--border-radius) / 2);
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.5rem;
+  font-size: 0.875rem;
+  width: fit-content;
+}
+
+.navbar-nav {
+  margin: auto;
+}
